@@ -1,6 +1,6 @@
 {
   "gitSyncId": "6b2bed1aaebd3ef3e47dd796_98af3cc4-a580-49a2-a7c6-2c483bb829ce",
-  "id": "DarrylAlmeida_UpdateUsr",
+  "id": "2026-project-1_UpdateUsr",
   "pluginId": "postgres-plugin",
   "pluginType": "DB",
   "unpublishedAction": {
@@ -28,7 +28,7 @@
       }
     ],
     "name": "UpdateUsr",
-    "pageId": "DarrylAlmeida",
+    "pageId": "2026-project-1",
     "runBehaviour": "MANUAL",
     "userSetOnLoad": false
   }

@@ -1,6 +1,6 @@
 {
   "gitSyncId": "6b2bed1aaebd3ef3e47dd796_a458406d-8f7f-4a09-933f-fc67d628a66e",
-  "id": "DarrylAlmeida_AddUser",
+  "id": "2026-project-1_AddUser",
   "pluginId": "postgres-plugin",
   "pluginType": "DB",
   "unpublishedAction": {
@@ -28,7 +28,7 @@
       }
     ],
     "name": "AddUser",
-    "pageId": "DarrylAlmeida",
+    "pageId": "2026-project-1",
     "runBehaviour": "MANUAL",
     "userSetOnLoad": false
   }

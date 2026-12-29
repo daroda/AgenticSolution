@@ -1,6 +1,6 @@
 {
   "gitSyncId": "6b2bed1aaebd3ef3e47dd796_600c4529-09d3-45ff-9dc2-0d61840fcf6c",
-  "id": "DarrylAlmeida_GetGender",
+  "id": "2026-project-1_GetGender",
   "pluginId": "postgres-plugin",
   "pluginType": "DB",
   "unpublishedAction": {
@@ -28,7 +28,7 @@
       }
     ],
     "name": "GetGender",
-    "pageId": "DarrylAlmeida",
+    "pageId": "2026-project-1",
     "runBehaviour": "AUTOMATIC",
     "userSetOnLoad": false
   }
