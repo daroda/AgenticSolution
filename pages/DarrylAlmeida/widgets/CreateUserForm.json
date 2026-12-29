@@ -5,7 +5,7 @@
   "borderColor": "#E0DEDE",
   "borderRadius": "{{appsmith.theme.borderRadius.appBorderRadius}}",
   "borderWidth": "1",
-  "bottomRow": 107,
+  "bottomRow": 111,
   "boxShadow": "{{appsmith.theme.boxShadow.appBoxShadow}}",
   "childStylesheet": {
     "ARRAY": {
@@ -195,7 +195,7 @@
   "mobileTopRow": 44,
   "needsErrorInfo": false,
   "onSubmit": "{{AddUser.run().then(() => {\n  GetUsers.run();\n});}}",
-  "originalBottomRow": 111,
+  "originalBottomRow": 107,
   "originalTopRow": 51,
   "parentColumnSpace": 20.125,
   "parentId": "0",

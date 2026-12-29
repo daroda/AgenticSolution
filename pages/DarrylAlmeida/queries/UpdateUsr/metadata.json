@@ -1,11 +1,11 @@
 {
-  "gitSyncId": "6b2bed1aaebd3ef3e47dd796_a458406d-8f7f-4a09-933f-fc67d628a66e",
-  "id": "Page1_AddUser",
+  "gitSyncId": "6b2bed1aaebd3ef3e47dd796_98af3cc4-a580-49a2-a7c6-2c483bb829ce",
+  "id": "DarrylAlmeida_UpdateUsr",
   "pluginId": "postgres-plugin",
   "pluginType": "DB",
   "unpublishedAction": {
     "actionConfiguration": {
-      "body": "INSERT INTO public.\"users\" (\"gender\", \"phone\", \"email\", \"name\")\n  VALUES ('{{CreateUserForm.formData.gender}}', '{{CreateUserForm.formData.phone}}', '{{CreateUserForm.formData.email}}','{{CreateUserForm.formData.name}}' );",
+      "body": "UPDATE public.\"users\" SET\n    gender = {{UpdateUser.formData.gender}},\n\t\tphone= {{UpdateUser.formData.phone}},\n\t\temail= {{UpdateUser.formData.email}},\n\t\tname= {{UpdateUser.formData.name}}\n   \n  WHERE id = {{UpdateUser.formData.id}}; -- Specify a valid condition here. Removing the condition may update every row in the table!",
       "encodeParamsToggle": true,
       "paginationType": "NONE",
       "pluginSpecifiedTemplates": [
@@ -27,8 +27,8 @@
         "key": "body"
       }
     ],
-    "name": "AddUser",
-    "pageId": "Page1",
+    "name": "UpdateUsr",
+    "pageId": "DarrylAlmeida",
     "runBehaviour": "MANUAL",
     "userSetOnLoad": false
   }

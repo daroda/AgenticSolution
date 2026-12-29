@@ -1,6 +1,7 @@
 {
   "gitSyncId": "6b2bed1aaebd3ef3e47dd796_3ef0b4ee-c0af-433e-80d0-bd19562ee2a3",
   "unpublishedPage": {
+    "isHidden": false,
     "layouts": [
       {
         "dsl": {
@@ -26,7 +27,7 @@
         }
       }
     ],
-    "name": "Page1",
-    "slug": "page1"
+    "name": "DarrylAlmeida",
+    "slug": "darrylalmeida"
   }
 }
