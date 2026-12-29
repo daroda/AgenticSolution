@@ -1,0 +1,7 @@
+UPDATE public."users" SET
+    gender = {{UpdateUser.formData.gender}},
+		phone= {{UpdateUser.formData.phone}},
+		email= {{UpdateUser.formData.email}},
+		name= {{UpdateUser.formData.name}}
+   
+  WHERE id = {{UpdateUser.formData.id}}; -- Specify a valid condition here. Removing the condition may update every row in the table!

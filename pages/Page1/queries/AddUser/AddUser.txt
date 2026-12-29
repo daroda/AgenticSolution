@@ -1,0 +1,2 @@
+INSERT INTO public."users" ("gender", "phone", "email", "name")
+  VALUES ('{{CreateUserForm.formData.gender}}', '{{CreateUserForm.formData.phone}}', '{{CreateUserForm.formData.email}}','{{CreateUserForm.formData.name}}' );

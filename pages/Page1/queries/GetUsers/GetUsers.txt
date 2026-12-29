@@ -1,0 +1,2 @@
+SELECT id,name,Email,phone,gender FROM public.users
+where gender ILIKE '{{GenderFilter.selectedOptionValue}}'

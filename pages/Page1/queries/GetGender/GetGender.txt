@@ -1,0 +1,2 @@
+SELECT DISTINCT(gender) FROM public."users" WHERE gender <> '';
+--where gender ILIKE '{{GenderFilter.selectedOptionValue}}'
